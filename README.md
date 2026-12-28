@@ -19,21 +19,27 @@ I'm a Computer Science graduate and former Research Intern at **Space Applicatio
 - HTML
 - CSS
 
-**Frameworks & Technologies**
-- Django
-- Django REST Framework
-- React
+**Frameworks & Libraries**
 - Scikit-learn
+- TensorFlow
 - LangChain
-- Google Gemini API
-- REST APIs
+- Google ADK
+
+**AI & Machine Learning**
+- Machine Learning
+- Deep Learning
+- Generative AI
+- RAG
+- Computer Vision
+- Agentic AI
 
 **Tools & Databases**
 - MySQL
-- PostgreSQL
-- SQLite
-- Git & GitHub
 - ChromaDB
+- Git & GitHub
+- Jupyter Notebook
+- VS Code
+- Streamlit
 
 ## 🚀 Featured Projects
 
